@@ -1,0 +1,16 @@
+producto_id,nombre,categoria,precio,costo
+1,Laptop Pro 14,Electrónica,24999.0,14146.67
+2,Laptop Básica,Electrónica,11999.0,7944.16
+3,Monitor 27,Electrónica,5499.0,3522.16
+4,Audífonos BT,Electrónica,1299.0,907.24
+5,Mouse inalámbrico,Accesorios,399.0,264.54
+6,Teclado mecánico,Accesorios,1499.0,907.48
+7,Mochila,Accesorios,899.0,632.7
+8,Cable USB-C,Accesorios,199.0,145.63
+9,Silla ergonómica,Muebles,6999.0,5439.54
+10,Escritorio,Muebles,4599.0,3287.02
+11,Lámpara LED,Muebles,749.0,468.43
+12,Libro Python,Libros,649.0,461.33
+13,Libro Estadística,Libros,799.0,445.67
+14,Cuaderno,Papelería,89.0,71.17
+15,Plumas (paquete),Papelería,59.0,44.95

@@ -1,0 +1,1 @@
+Phase 0 to practice python, SQL, and analysis to become a Data Scientist. 

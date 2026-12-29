@@ -1,0 +1,626 @@
+pedido_id,cliente_id,fecha,canal,ciudad,total,estatus
+159,155,2025-02-03, web ,Tijuana,"$65,335.20",Entregado
+459,138,2024-12-02, tienda ,Querétaro,"$35,997.00",Entregado
+303,96,2025-01-08,TIENDA,Ciudad de México,"$39,339.50",Entregado
+391,85,2024-07-28,Web,Mérida,"$251,223.10",Entregado
+600,99,25/08/2024, app ,Tijuana,71627.30,Entregado
+163,111,2025-11-28, app ,Querétaro,45792.95,Entregado
+100,160,2025-10-19,App,Monterrey,"$12,254.50",Entregado
+349,154,06/07/2024,Web,Puebla,50397.00,Entregado
+403,32,2025-04-11, web ,Ciudad de México,32394.50,Entregado
+191,167,2025-05-17,Web,Querétaro,59994.00,Entregado
+538,48,2025-06-07,Web,Mérida,11399.05,Entregado
+513,137,2024-05-31,App,Querétaro,76912.20,Entregado
+293,66,27/08/2025, web ,Tijuana,"$14,594.30",Entregado
+430,14,28/11/2024,WEB,Ciudad de México,"$39,553.45",Entregado
+282,200,2024-01-07,App,Monterrey,1947.00,Entregado
+304,96,16/11/2025,Web,CDMX,24486.45,Entregado
+253,107,2024-11-09,WEB,Ciudad de México,"$12,485.20",Entregado
+387,16,2025-04-18, web ,Tijuana,79501.05,Entregado
+129,98,2025-04-08,Web,Mérida,63747.45,Entregado
+339,184,2024-09-26,Web,,3557.75,Entregado
+50,156,01/12/2024,APP,Querétaro,$537.30,Entregado
+14,28,21/08/2025,Web,Monterrey,$339.15,Entregado
+201,142,21/12/2024,WEB,Monterrey,"$64,625.70",Entregado
+345,170,2025-08-21,APP,Puebla,34418.00,Entregado
+33,114,2025-05-02,Web,Querétaro,5694.00,Entregado
+60,156,2025-02-04,App,Querétaro,"$10,306.15",Entregado
+390,85,2025-09-16, tienda ,Mérida,7884.10,Entregado
+133,98,10/07/2024,Web,Mérida,,Entregado
+247,177,05/10/2024,TIENDA,Mérida,8100.35,Entregado
+222,106,2025-04-15,Web,Puebla,120085.20,Entregado
+580,123,04/01/2025,Tienda,Ciudad de México,"$21,543.55",Entregado
+11,28,2025-03-26, app ,Monterrey,"$7,179.25",Devuelto
+546,36,2024-06-29,Tienda,Mérida,"$37,047.15",Entregado
+252,107,21/08/2024,APP,Cd. de México,"$66,256.20",Entregado
+32,114,2024-09-20,Web,Querétaro,"$22,558.10",Entregado
+535,48,2025-02-09,WEB,Mérida,11399.05,Entregado
+231,87,2024-05-26,Web,León,$199.00,Entregado
+483,55,2025-03-31,App,Puebla,3445.00,Entregado
+444,74,16/03/2025,WEB,Monterrey,"$1,348.20",Entregado
+407,32,2025-01-27, app ,Ciudad de México,15776.25,Entregado
+383,143,08/11/2025,Web,Tijuana,3948.65,Entregado
+235,87,2024-10-24, web ,León,"$6,827.10",Entregado
+507,29,2024-12-01,Tienda,Tijuana,"$23,050.75",Cancelado
+381,143,2025-03-26,Web,Tijuana,7583.10,Entregado
+210,116,27/06/2025,APP,León,25867.30,Entregado
+151,117,2025-11-02, web ,Puebla,11598.05,Entregado
+574,104,2025-01-26,WEB,Guadalajara,557.05,Entregado
+17,126,2025-03-02,TIENDA,Querétaro,674.10,Entregado
+434,14,19/02/2025,Web,Ciudad de México,"$7,616.55",Entregado
+388,16,12/02/2025,Web,Tijuana,,Cancelado
+485,180,2024-05-28,WEB,Tijuana,2263.15,Entregado
+533,48,2024-11-15,App,Mérida,7548.05,Entregado
+386,16,2025-07-19,Web,Tijuana,32593.80,Entregado
+490,124,26/04/2025,App,Querétaro,"$22,278.25",Entregado
+521,179,10/07/2025,Web,Ciudad de México,"$3,494.00",Entregado
+268,25,17/04/2025,App,Monterrey,"$3,713.00",Entregado
+182,168,2024-03-27, app ,Mérida,249990.00,Entregado
+379,143,2025-08-13, app ,Tijuana,3351.15,Entregado
+332,22,2024-05-21,Web,Mérida,398.00,Entregado
+494,124,2024-10-30,WEB,Querétaro,2297.00,Entregado
+130,98,2024-04-21,APP,Mérida,"$12,223.05",Entregado
+6,110,2024-09-20,Web,Querétaro,5611.00,Entregado
+118,141,2025-11-23,APP,Ciudad de México,60194.00,Entregado
+320,122,2025-01-21,APP,Guadalajara,"$2,035.25",Entregado
+474,199,2025-11-26, web ,Cd. de México,15150.20,Entregado
+590,152,17/08/2024,App,Monterrey,7567.60,Entregado
+234,87,05/01/2024,APP,León,"$41,855.10",Entregado
+243,177,02/04/2024,App,Mérida,$59.00,Entregado
+307,40,09/09/2025,APP,Ciudad de México,38249.40,Entregado
+476,199,2024-09-07,Tienda,Ciudad de México,2157.30,Entregado
+152,117,10/01/2024,Web,Puebla,,Entregado
+520,179,2025-06-26,App,Cd. de México,1548.00,Entregado
+266,25,16/04/2025,App,Monterrey,"$1,298.00",Entregado
+271,81,2025-07-17,Web,Guadalajara,"$51,666.15",Entregado
+39,21,09/03/2024,Web,Cd. de México,"$31,126.30",Entregado
+43,83,2025-12-27, tienda ,Guadalajara,82023.15,Entregado
+449,80,14/10/2024, web ,,,Entregado
+511,137,05/07/2025,TIENDA,Querétaro,"$6,649.05",Entregado
+299,96,2025-07-29,TIENDA,cdmx,23130.05,Entregado
+52,156,2024-09-15,Web,Querétaro,58491.35,Entregado
+343,170,25/08/2024,WEB,Puebla,2257.10,Entregado
+81,33,31/07/2025,Web,Ciudad de México,46501.25,Entregado
+440,74,2024-12-24,Web,Monterrey,"$6,200.15",Entregado
+382,143,2025-11-30, web ,Tijuana,"$1,283.25",Entregado
+137,98,2024-11-18, tienda ,Mérida,"$35,988.15",Entregado
+576,131,04/12/2025,WEB,Guadalajara,,Entregado
+136,98,04/03/2025,App,Mérida,"$18,053.85",Entregado
+269,25,12/02/2025, tienda ,Monterrey,17795.00,Entregado
+325,18,2024-05-02,Tienda,Tijuana,"$67,510.50",Entregado
+61,38,06/10/2025,WEB,León,"$21,898.15",Entregado
+26,114,04/10/2024,WEB,Querétaro,$749.00,Cancelado
+559,135,26/06/2025,App,Querétaro,"$13,206.40",Entregado
+308,40,14/12/2025,App,Ciudad de México,"$3,013.10",Entregado
+277,81,2025-02-27, web ,Guadalajara,7731.25,Entregado
+42,83,30/03/2024,Tienda,Guadalajara,3828.05,Devuelto
+439,74,2025-08-22, web ,Monterrey,7838.10,Cancelado
+389,85,2024-11-16,Web,Mérida,10773.20,Entregado
+173,30,2024-06-22,TIENDA,Mérida,"$10,294.60",Entregado
+155,117,27/10/2025,Web,Puebla,"$1,944.65",Entregado
+378,143,17/08/2024, web ,Tijuana,"$2,632.15",Entregado
+194,167,2024-06-10,APP,Querétaro,22709.80,Entregado
+132,98,2025-04-05,App,Mérida,"$2,957.10",Entregado
+86,33,07/06/2024,Web,Ciudad de México,"$71,247.15",Cancelado
+2,110,2025-07-02,Web,Querétaro,899.00,Entregado
+313,40,2024-06-14, web ,CDMX,"$53,997.35",Entregado
+9,28,2024-08-27,Web,Monterrey,23344.25,Entregado
+167,111,04/10/2025,Web,Querétaro,"$36,925.45",Entregado
+54,156,2024-10-04,Web,Querétaro,12057.85,Cancelado
+369,34,2025-08-08,WEB,León,"$6,205.10",Entregado
+329,22,2024-09-25, web ,Mérida,3377.10,Entregado
+176,30,18/03/2025,Web,Mérida,$855.05,Cancelado
+432,14,28/01/2025,WEB,cdmx,6896.35,Entregado
+10,28,29/10/2024,Tienda,Monterrey,"$13,998.00",Entregado
+138,98,02/12/2025,WEB,Mérida,22066.05,Entregado
+462,138,2025-05-20,Web,Querétaro,15072.55,Devuelto
+55,156,2025-04-27, web ,Querétaro,12046.15,Cancelado
+330,22,22/12/2024,Tienda,Mérida,7753.85,Entregado
+465,199,2024-12-04,Tienda,CDMX,3222.30,Entregado
+443,74,2025-11-30,App,Monterrey,20997.00,Entregado
+598,99,29/04/2024,Web,Tijuana,"$25,329.70",Entregado
+79,17,20/12/2024, web ,Puebla,$674.10,Entregado
+310,40,29/07/2024,App,Cd. de México,29846.10,Entregado
+588,152,13/11/2024,Tienda,Monterrey,,Entregado
+321,18,2025-10-10,APP,Tijuana,,Entregado
+185,167,2025-09-26, app ,Querétaro,,Entregado
+242,177,2025-12-21,Web,Mérida,4676.50,Entregado
+561,135,2025-12-17, app ,Querétaro,"$29,111.55",Entregado
+375,143,28/12/2025, app ,Tijuana,"$6,787.20",Entregado
+453,80,2024-04-28,Web,,"$22,298.35",Entregado
+347,170,2025-07-02, web ,Puebla,,Entregado
+351,154,2025-01-03,Web,Puebla,,Entregado
+287,200,2024-03-15,Web,Monterrey,,Entregado
+565,127,2025-10-21,Web,Guadalajara,$169.10,Entregado
+517,179,2025-10-13,Web,Ciudad de México,"$9,697.85",Entregado
+236,87,20/01/2024,Web,León,1818.10,Entregado
+328,24,04/01/2025, web ,Querétaro,6678.55,Entregado
+169,111,17/02/2024,WEB,Querétaro,4843.25,Entregado
+37,19,2025-09-21, tienda ,Ciudad de México,22798.10,Entregado
+275,81,2024-10-10,Web,Guadalajara,855.20,Entregado
+411,91,2024-05-04,App,León,15826.80,Entregado
+41,21,2024-04-30,Web,Ciudad de México,"$12,458.05",Entregado
+281,200,13/03/2024, app ,Monterrey,"$2,122.35",Entregado
+289,200,2024-12-02, app ,Monterrey,"$4,894.00",Entregado
+427,14,2024-01-30,Web,Ciudad de México,,Entregado
+393,85,2025-10-30,App,Mérida,50634.65,Entregado
+361,34,2024-03-09,Web,León,25083.55,Cancelado
+457,138,2024-05-02,Tienda,Querétaro,6649.05,Entregado
+216,106,2024-01-30,WEB,Puebla,25083.55,Entregado
+411,91,2024-05-04,App,León,15826.80,Entregado
+592,99,2024-04-20, app ,Tijuana,5965.35,Entregado
+410,91,2025-08-15,Web,León,5348.15,Entregado
+599,99,2025-03-18, tienda ,Tijuana,"$27,107.65",Entregado
+355,154,2025-05-16,Tienda,Puebla,"$24,999.00",Devuelto
+157,117,2025-03-15,WEB,Puebla,,Entregado
+448,80,01/10/2025, web ,,31796.10,Entregado
+412,91,2025-09-11,Tienda,León,"$53,544.60",Devuelto
+246,177,2024-04-05,Web,Mérida,854.05,Entregado
+350,154,2024-12-17,TIENDA,Puebla,"$36,450.90",Entregado
+504,29,04/12/2024, web ,Tijuana,14697.00,Entregado
+456,138,27/12/2024, app ,Querétaro,15497.00,Entregado
+170,111,17/08/2024, web ,Querétaro,11287.10,Entregado
+482,55,14/02/2024,Web,Puebla,5748.10,Entregado
+219,106,2024-06-15, tienda ,Puebla,1255.45,Entregado
+502,29,2025-01-15, web ,Tijuana,6118.25,Entregado
+324,18,2024-08-28,APP,Tijuana,3566.30,Entregado
+27,114,2025-09-04, web ,Querétaro,6512.25,Entregado
+239,177,05/06/2024,WEB,Mérida,399.00,Entregado
+135,98,2024-03-27, app ,Mérida,11738.20,Entregado
+316,122,2024-07-18,WEB,Guadalajara,14697.00,Entregado
+578,123,2025-02-08,APP,CDMX,,Entregado
+432,14,28/01/2025,WEB,cdmx,6896.35,Entregado
+76,17,2024-11-03,Web,Puebla,"$15,993.00",Entregado
+38,19,07/01/2025,App,CDMX,74745.45,Entregado
+365,34,2025-08-13,WEB,León,17800.20,Entregado
+528,72,06/09/2025,Tienda,Mérida,"$139,941.10",Entregado
+544,15,2025-08-24,App,Puebla,"$76,736.30",Entregado
+36,19,2024-11-09,Web,Ciudad de México,1047.00,Entregado
+336,184,2025-04-27,App,,"$4,906.70",Entregado
+420,109,2025-06-12,Web,Mérida,"$1,086.00",Entregado
+575,131,30/01/2024, web ,Guadalajara,46535.65,Entregado
+380,143,2024-07-12, web ,Tijuana,326.00,Entregado
+477,55,10/06/2024,WEB,Puebla,24999.00,Entregado
+168,111,2024-04-28,WEB,Querétaro,267.00,Entregado
+158,130,05/12/2025, tienda ,Tijuana,9858.30,Entregado
+570,127,16/05/2024,WEB,Guadalajara,"$7,023.55",Entregado
+74,17,2025-01-18,Web,Puebla,"$9,397.70",Entregado
+454,80,2024-10-22,Tienda,,50220.50,Entregado
+24,183,20/07/2025,APP,Puebla,137110.80,Entregado
+556,36,2024-11-15,Web,Mérida,5506.50,Entregado
+254,107,14/03/2024,Tienda,cdmx,"$7,138.15",Entregado
+342,184,2025-09-21,App,,"$1,757.00",Entregado
+140,98,2025-01-10,APP,Mérida,29192.30,Entregado
+49,83,2024-06-06,Web,Guadalajara,54174.15,Entregado
+196,142,14/11/2024,Web,Monterrey,4620.70,Entregado
+112,141,05/02/2025, web ,Ciudad de México,1548.00,Entregado
+314,40,2024-04-03,Tienda,CDMX,,Entregado
+166,111,09/12/2024,TIENDA,Querétaro,718.20,Entregado
+294,96,2025-11-10,Web,Ciudad de México,899.00,Entregado
+371,34,26/06/2024,Web,León,"$9,198.00",Cancelado
+414,109,2024-11-13,App,Mérida,"$90,672.00",Devuelto
+190,167,2024-01-29,App,Querétaro,"$14,406.15",Entregado
+85,33,16/08/2024, tienda ,Cd. de México,"$1,577.10",Entregado
+276,81,2025-09-20, tienda ,Guadalajara,764.15,Entregado
+192,167,2024-05-13, web ,Querétaro,41602.20,Entregado
+318,122,2025-07-26, tienda ,Guadalajara,,Entregado
+296,96,01/08/2025, tienda ,cdmx,29831.20,Entregado
+446,80,2024-12-05,Web,,60064.50,Devuelto
+489,124,16/08/2025,Web,Querétaro,"$46,158.15",Cancelado
+591,152,11/09/2024,APP,Monterrey,6999.00,Entregado
+230,87,01/11/2024,Web,León,8651.25,Entregado
+19,183,2025-05-26,APP,Puebla,20432.50,Entregado
+475,199,2024-06-27, web ,Ciudad de México,1653.05,Entregado
+588,152,13/11/2024,Tienda,Monterrey,,Entregado
+235,87,2024-10-24, web ,León,"$6,827.10",Entregado
+233,87,10/10/2025,Web,León,132003.35,Entregado
+480,55,2025-01-05,Tienda,Puebla,"$1,197.00",Devuelto
+120,84,05/05/2025,Web,Ciudad de México,"$2,100.75",Devuelto
+305,96,2025-06-30,App,cdmx,80114.20,Entregado
+335,184,28/11/2024,Tienda,,"$6,247.00",Entregado
+42,83,30/03/2024,Tienda,Guadalajara,3828.05,Devuelto
+225,106,06/02/2024,App,Puebla,,Devuelto
+115,141,2025-06-04,WEB,Ciudad de México,,Entregado
+360,154,03/02/2025, web ,Puebla,"$17,524.10",Entregado
+333,22,2025-03-25,Web,Mérida,"$252,028.30",Entregado
+29,114,2025-07-24, web ,Querétaro,2998.00,Entregado
+353,154,2025-01-31,App,Puebla,1557.05,Entregado
+564,135,2025-02-09,Web,Querétaro,6717.75,Cancelado
+72,38,2024-10-23, tienda ,León,590.00,Entregado
+573,104,20/11/2025,Web,Guadalajara,3981.55,Entregado
+12,28,2024-09-07,APP,Monterrey,1274.15,Entregado
+374,143,21/11/2025,App,Tijuana,235439.10,Entregado
+572,104,2024-02-20,WEB,Guadalajara,"$16,572.30",Entregado
+93,71,2024-09-02,App,,3367.10,Devuelto
+264,25,2025-05-23,APP,Monterrey,6532.30,Entregado
+539,48,24/08/2024, app ,Mérida,$649.00,Entregado
+309,40,06/01/2024,App,Ciudad de México,"$5,949.15",Entregado
+566,127,27/04/2025,APP,Guadalajara,"$13,353.05",Cancelado
+53,156,2025-05-30,Web,Querétaro,399.00,Entregado
+476,199,2024-09-07,Tienda,Ciudad de México,2157.30,Entregado
+272,81,17/08/2025,Tienda,Guadalajara,"$16,178.60",Entregado
+577,131,2025-09-04, app ,Guadalajara,$379.05,Entregado
+215,59,2025-11-06,Web,Ciudad de México,23157.20,Entregado
+397,85,2025-09-17, app ,Mérida,"$6,649.05",Entregado
+260,25,2025-11-03,Tienda,Monterrey,4558.15,Entregado
+40,21,2025-08-10,WEB,Ciudad de México,9417.20,Entregado
+534,48,2025-05-02,TIENDA,Mérida,,Entregado
+551,36,2025-12-20, web ,Mérida,15845.15,Entregado
+594,99,2024-08-04, web ,Tijuana,11037.15,Entregado
+241,177,16/10/2024,Web,Mérida,"$21,268.20",Entregado
+516,179,13/02/2024, tienda ,Ciudad de México,14748.65,Entregado
+488,124,2025-07-20,TIENDA,Querétaro,10888.10,Entregado
+141,153,2025-03-25,Tienda,León,2887.45,Entregado
+416,109,25/05/2025,App,Mérida,89.00,Entregado
+209,116,23/09/2024,Web,León,"$12,666.75",Entregado
+162,111,2024-10-11,WEB,Querétaro,5433.20,Entregado
+171,26,2025-02-20,Web,Ciudad de México,1167.20,Entregado
+265,25,2024-10-14,WEB,Monterrey,1299.00,Entregado
+73,17,2025-12-23, web ,Puebla,27234.15,Cancelado
+399,85,2025-07-14, web ,Mérida,$649.00,Entregado
+154,117,2024-05-20, web ,Puebla,$727.20,Entregado
+553,36,2025-09-16,Web,Mérida,21287.65,Devuelto
+69,38,2025-10-15,Web,León,,Entregado
+228,87,2024-11-10,WEB,León,4361.25,Cancelado
+506,29,2025-06-23,Web,Tijuana,"$7,378.05",Entregado
+469,199,2024-11-12,WEB,Ciudad de México,"$22,751.40",Devuelto
+478,55,2025-12-24,APP,Puebla,"$2,380.55",Cancelado
+248,177,2025-11-25,Web,Mérida,"$262,429.00",Entregado
+513,137,2024-05-31,App,Querétaro,76912.20,Entregado
+568,127,2024-07-07,APP,Guadalajara,"$25,898.00",Entregado
+71,38,08/02/2024,Tienda,León,50558.50,Entregado
+492,124,2024-06-14, app ,Querétaro,199.00,Entregado
+104,163,2025-07-10,TIENDA,Querétaro,12052.10,Entregado
+466,199,05/05/2024, app ,Ciudad de México,7999.75,Cancelado
+211,116,2024-08-27,Tienda,León,$719.10,Entregado
+530,72,2025-08-07,Web,Mérida,35218.90,Entregado
+509,29,08/11/2025, tienda ,Tijuana,$359.10,Entregado
+87,33,2025-09-21,APP,Ciudad de México,1299.00,Cancelado
+583,152,2024-10-06, app ,Monterrey,29138.10,Entregado
+357,154,2024-12-18,Web,Puebla,"$22,878.15",Entregado
+286,200,2024-06-13, web ,Monterrey,39684.60,Entregado
+463,138,09/09/2025,Web,Querétaro,33591.95,Entregado
+121,84,2025-01-08,Web,CDMX,1315.80,Entregado
+84,33,2025-01-26,Web,Ciudad de México,28168.10,Cancelado
+280,81,2024-10-18, web ,Guadalajara,,Entregado
+512,137,2024-11-21,App,Querétaro,112.10,Entregado
+433,14,27/04/2024,APP,Ciudad de México,89.00,Entregado
+514,179,22/10/2024, web ,CDMX,"$96,984.05",Entregado
+499,29,2025-12-01,App,Tijuana,15559.35,Entregado
+251,107,2025-03-03,APP,cdmx,130.25,Entregado
+460,138,13/05/2025,APP,Querétaro,10317.15,Cancelado
+418,109,2024-06-11,Tienda,Mérida,31007.15,Entregado
+220,106,2025-02-23, app ,Puebla,845.75,Entregado
+106,163,2024-03-15,Web,Querétaro,"$32,255.20",Entregado
+28,114,07/06/2025, app ,Querétaro,"$2,697.00",Devuelto
+261,25,22/05/2025,App,Monterrey,"$4,889.00",Entregado
+437,74,2025-11-06,APP,Monterrey,89.00,Devuelto
+258,107,23/02/2025,WEB,Ciudad de México,"$2,277.15",Entregado
+472,199,10/04/2024,Web,CDMX,267.00,Entregado
+458,138,18/04/2025,Web,Querétaro,50248.75,Entregado
+218,106,2024-12-18, web ,Puebla,399.00,Cancelado
+402,32,2025-11-19,Web,Ciudad de México,"$20,398.30",Entregado
+417,109,2025-03-27,TIENDA,Mérida,35761.00,Entregado
+270,81,2024-11-13,Web,Guadalajara,899.00,Entregado
+144,136,09/09/2024, tienda ,Puebla,827.00,Entregado
+102,163,2025-11-18,Web,Querétaro,1299.00,Entregado
+582,123,11/02/2024,Web,Ciudad de México,38307.95,Devuelto
+214,59,29/12/2025,Tienda,cdmx,3758.45,Entregado
+401,32,2025-07-14,Web,Ciudad de México,"$99,481.45",Entregado
+560,135,17/10/2025,Web,Querétaro,17498.00,Entregado
+108,163,05/10/2025,Web,Querétaro,39642.60,Entregado
+569,127,2024-04-23,Web,Guadalajara,4087.15,Entregado
+20,183,28/05/2025, app ,Puebla,12073.05,Entregado
+57,156,2024-09-22, web ,Querétaro,"$44,617.50",Entregado
+484,180,10/04/2024,Web,Tijuana,2043.15,Entregado
+25,183,2025-12-23,Web,Puebla,1169.10,Entregado
+526,197,2025-03-17,Web,Puebla,$199.00,Entregado
+300,96,2025-05-12,Tienda,Ciudad de México,"$30,997.00",Entregado
+22,183,15/04/2025,Web,Puebla,47985.35,Entregado
+147,136,22/08/2025, web ,Puebla,558.10,Entregado
+58,156,2025-05-28,Tienda,Querétaro,11598.00,Entregado
+1,110,04/11/2024,Web,Querétaro,"$6,263.15",Entregado
+179,168,31/05/2024, web ,Mérida,46544.05,Entregado
+295,96,2025-08-03,Web,Ciudad de México,"$7,098.10",Devuelto
+223,106,2024-03-06,WEB,Puebla,609.30,Entregado
+131,98,2024-08-25,App,Mérida,867.00,Entregado
+267,25,2024-07-30,Web,Monterrey,1285.65,Entregado
+255,107,2024-10-28,Tienda,Ciudad de México,3823.00,Entregado
+292,66,2024-03-18,TIENDA,Tijuana,84.55,Entregado
+438,74,2025-03-11, web ,Monterrey,"$1,572.10",Entregado
+290,158,16/11/2024,Web,Mérida,"$8,049.65",Entregado
+92,71,2025-07-30,APP,,6703.30,Entregado
+327,18,2024-02-03,App,Tijuana,12377.10,Entregado
+445,74,19/04/2025,APP,Monterrey,$189.05,Cancelado
+384,16,24/09/2025,Tienda,Tijuana,"$21,249.15",Entregado
+552,36,2025-06-08, web ,Mérida,"$67,603.50",Entregado
+344,170,2025-12-17,APP,Puebla,16223.40,Entregado
+523,45,2025-12-20,APP,Monterrey,26076.25,Entregado
+470,199,2025-11-26, tienda ,Ciudad de México,12058.00,Entregado
+156,117,10/08/2024,Web,Puebla,9198.00,Entregado
+548,36,13/03/2025,WEB,Mérida,$679.15,Entregado
+221,106,2024-06-26,App,Puebla,,Entregado
+83,33,2024-02-02,WEB,Ciudad de México,14281.50,Entregado
+366,34,2024-11-18, app ,León,"$2,312.15",Devuelto
+436,74,2024-11-15, app ,Monterrey,4070.10,Entregado
+496,124,2025-09-25, web ,Querétaro,13998.00,Entregado
+542,15,2025-08-30,WEB,Puebla,"$80,509.05",Entregado
+113,141,04/07/2025,Web,Ciudad de México,16023.15,Entregado
+425,109,2025-03-07,APP,Mérida,5407.10,Entregado
+415,109,16/02/2025,App,Mérida,23998.00,Entregado
+499,29,2025-12-01,App,Tijuana,15559.35,Entregado
+150,76,27/11/2024,WEB,Querétaro,"$44,296.30",Entregado
+94,71,19/07/2025,WEB,,23297.10,Entregado
+51,156,2025-01-11,App,Querétaro,"$1,648.15",Entregado
+158,130,05/12/2025, tienda ,Tijuana,9858.30,Entregado
+450,80,2024-06-03,App,,1477.20,Entregado
+206,174,2024-10-21,Web,León,34016.55,Entregado
+128,84,2024-04-28,Tienda,Ciudad de México,2311.40,Entregado
+237,177,2025-10-28,App,Mérida,"$26,494.30",Entregado
+359,154,09/11/2024,Web,Puebla,51974.10,Entregado
+338,184,2024-10-08,Web,,44998.20,Entregado
+473,199,2025-05-25, app ,Ciudad de México,$799.00,Entregado
+212,116,04/05/2025, tienda ,León,"$29,799.25",Entregado
+486,180,03/10/2024,Web,Tijuana,379.05,Entregado
+354,154,17/07/2024,APP,Puebla,2178.15,Entregado
+394,85,25/08/2025,Tienda,Mérida,6487.00,Entregado
+419,109,2025-01-27,Tienda,Mérida,28693.00,Entregado
+188,167,2024-09-03, web ,Querétaro,7990.00,Entregado
+595,99,03/05/2025,WEB,Tijuana,11464.30,Entregado
+399,85,2025-07-14, web ,Mérida,$649.00,Entregado
+142,153,2025-09-16,APP,León,3566.10,Entregado
+435,74,26/01/2025,Web,Monterrey,16149.20,Entregado
+373,143,2024-05-29,APP,Tijuana,$399.00,Entregado
+322,18,2025-12-18,TIENDA,Tijuana,1798.00,Entregado
+238,177,2025-12-07,Web,Mérida,5949.15,Entregado
+426,14,22/11/2024,Web,cdmx,13145.40,Cancelado
+183,168,23/10/2025,WEB,Mérida,32247.25,Entregado
+145,136,17/08/2025,Web,Puebla,2510.30,Entregado
+205,174,2025-05-24,Tienda,León,2884.10,Entregado
+367,34,2025-01-19,App,León,7973.10,Cancelado
+593,99,2024-07-05,TIENDA,Tijuana,3586.15,Entregado
+555,36,04/10/2024, web ,Mérida,"$64,456.60",Entregado
+116,141,2025-09-07, app ,Ciudad de México,"$5,623.05",Entregado
+532,48,2024-05-19, web ,Mérida,"$28,547.20",Entregado
+405,32,2025-11-05,TIENDA,Ciudad de México,130988.00,Entregado
+455,80,2024-10-06,Web,,$758.10,Entregado
+491,124,11/08/2024,Web,Querétaro,,Entregado
+99,160,2024-05-29,Web,Monterrey,18559.45,Entregado
+442,74,2025-05-18,Web,Monterrey,"$9,898.20",Entregado
+257,107,07/05/2025,WEB,Ciudad de México,11666.05,Entregado
+500,29,03/10/2024, web ,Tijuana,25105.45,Cancelado
+501,29,2024-07-29,Web,Tijuana,"$3,167.15",Devuelto
+35,19,2025-03-10,Web,Ciudad de México,7398.00,Entregado
+562,135,05/04/2025,Web,Querétaro,30565.45,Entregado
+340,184,2025-05-15,Web,,,Entregado
+97,160,2025-12-13, app ,Monterrey,14572.25,Entregado
+165,111,2025-06-19, app ,Querétaro,"$14,114.00",Entregado
+119,84,24/01/2025,Tienda,Ciudad de México,12815.10,Entregado
+398,85,2024-05-11,TIENDA,Mérida,259887.70,Entregado
+91,71,16/02/2025,WEB,,770.55,Entregado
+356,154,2025-12-05,App,Puebla,"$22,945.15",Entregado
+538,48,2025-06-07,Web,Mérida,11399.05,Entregado
+364,34,15/06/2025,WEB,León,15941.05,Entregado
+200,142,2025-02-21, web ,Monterrey,399.00,Entregado
+8,176,09/08/2024,App,Ciudad de México,4369.05,Devuelto
+160,111,25/06/2024,App,Querétaro,"$24,999.00",Cancelado
+75,17,03/03/2025,Web,Puebla,"$8,768.95",Entregado
+291,66,2025-10-23,APP,Tijuana,21047.15,Entregado
+368,34,18/05/2024,Tienda,León,2612.55,Entregado
+337,184,2025-03-17,Tienda,,"$1,299.00",Entregado
+15,28,2025-06-17, tienda ,Monterrey,1348.20,Entregado
+495,124,11/06/2025,Tienda,Querétaro,11399.05,Entregado
+392,85,2025-06-25, app ,Mérida,8556.30,Entregado
+396,85,24/02/2025,Tienda,Mérida,49863.60,Cancelado
+377,143,2025-12-24,WEB,Tijuana,"$12,033.15",Entregado
+464,27,03/10/2025,WEB,Guadalajara,749.00,Entregado
+278,81,17/11/2024, tienda ,Guadalajara,636.65,Entregado
+47,83,2024-05-07,App,Guadalajara,3296.10,Entregado
+263,25,2025-01-27,App,Monterrey,,Entregado
+348,159,2024-12-23,Web,,9964.55,Entregado
+63,38,2024-11-17,Web,León,"$19,555.55",Entregado
+385,16,05/05/2025,Web,Tijuana,53.10,Entregado
+547,36,25/11/2025,App,Mérida,$649.00,Entregado
+109,163,04/07/2024,APP,Querétaro,13998.00,Entregado
+262,25,15/11/2024, web ,Monterrey,15393.15,Entregado
+587,152,01/07/2024,Web,Monterrey,39171.25,Entregado
+493,124,21/12/2025, web ,Querétaro,"$2,091.45",Entregado
+127,84,2025-04-19,App,Ciudad de México,26498.00,Entregado
+515,179,27/08/2025,APP,Ciudad de México,7113.75,Entregado
+360,154,03/02/2025, web ,Puebla,"$17,524.10",Entregado
+301,96,2025-03-02,App,Cd. de México,1658.05,Entregado
+540,48,25/05/2025,App,Mérida,,Devuelto
+306,40,09/02/2024,Tienda,Ciudad de México,"$11,999.00",Entregado
+134,98,2025-06-24,Tienda,Mérida,60010.85,Entregado
+487,180,2025-04-14, web ,Tijuana,"$2,095.30",Entregado
+68,38,2025-07-05, web ,León,44192.15,Entregado
+346,170,2025-09-04,APP,Puebla,11488.05,Entregado
+232,87,2024-11-16,App,León,2182.55,Entregado
+117,141,2025-06-29,WEB,CDMX,1499.00,Entregado
+105,163,2024-10-27,Tienda,Querétaro,"$14,508.60",Entregado
+367,34,2025-01-19,App,León,7973.10,Cancelado
+554,36,21/09/2024,WEB,Mérida,"$1,856.10",Entregado
+153,117,04/05/2025,WEB,Puebla,11999.00,Entregado
+107,163,2025-08-05,Tienda,Querétaro,39542.50,Entregado
+298,96,20/10/2024,App,Cd. de México,990.85,Entregado
+529,72,2025-12-14,App,Mérida,35997.00,Entregado
+451,80,03/02/2024,Web,,4538.15,Entregado
+208,116,2025-10-28,Tienda,León,"$19,989.00",Entregado
+370,34,2025-08-07,Web,León,616.55,Cancelado
+111,141,2025-07-28, web ,Cd. de México,18668.30,Entregado
+181,168,2024-05-04,Web,Mérida,18705.30,Entregado
+189,167,2025-08-12,Tienda,Querétaro,10026.95,Entregado
+82,33,18/12/2024, app ,Ciudad de México,168.15,Entregado
+123,84,2025-11-20,WEB,Ciudad de México,,Entregado
+471,199,2025-04-28,Tienda,Ciudad de México,2147.00,Entregado
+586,152,2025-08-05, web ,Monterrey,31492.45,Entregado
+384,16,24/09/2025,Tienda,Tijuana,"$21,249.15",Entregado
+481,55,2024-04-25,APP,Puebla,12793.55,Entregado
+519,179,15/06/2024,App,Ciudad de México,29604.65,Entregado
+285,200,2024-05-24,WEB,Monterrey,17640.30,Entregado
+66,38,2024-10-22,App,León,13271.90,Entregado
+404,32,28/12/2025, app ,Ciudad de México,11127.25,Entregado
+428,14,05/02/2025, web ,Ciudad de México,"$14,893.70",Entregado
+279,81,2025-08-24, app ,Guadalajara,38520.25,Entregado
+139,98,2025-08-02,App,Mérida,4139.10,Entregado
+585,152,2024-11-27,Web,Monterrey,11431.75,Entregado
+48,83,2024-09-13,Web,Guadalajara,12106.10,Cancelado
+67,38,2024-12-19,Tienda,León,"$25,076.35",Entregado
+596,99,2024-01-17,App,Tijuana,1299.00,Entregado
+124,84,2025-04-04,Tienda,Ciudad de México,8653.20,Entregado
+80,17,2025-11-17,Web,Puebla,$189.05,Entregado
+413,91,2025-07-30,Web,León,22611.05,Entregado
+563,135,2025-02-01,WEB,Querétaro,3047.70,Entregado
+557,36,13/05/2024,WEB,Mérida,46860.70,Cancelado
+341,184,2025-04-07,App,,4015.35,Entregado
+143,136,2024-12-30, web ,Puebla,"$106,779.00",Entregado
+18,126,2024-09-15,App,Querétaro,1476.00,Entregado
+224,106,2024-02-28,TIENDA,Puebla,"$7,502.50",Entregado
+122,84,2024-08-02,Web,Ciudad de México,253.65,Entregado
+177,168,2024-11-17, web ,Mérida,538.15,Entregado
+146,136,21/04/2025,App,Puebla,"$34,748.80",Entregado
+240,177,09/11/2025,App,Mérida,2605.30,Entregado
+98,160,2025-01-02, web ,Monterrey,61642.00,Entregado
+199,142,2025-11-01, web ,Monterrey,"$6,587.60",Entregado
+126,84,24/10/2025,Web,Cd. de México,"$33,195.30",Entregado
+284,200,30/06/2025,Web,Monterrey,12630.40,Entregado
+581,123,2024-06-03,App,Ciudad de México,36802.15,Cancelado
+468,199,2025-10-08,APP,Ciudad de México,61538.95,Entregado
+530,72,2025-08-07,Web,Mérida,35218.90,Entregado
+217,106,22/12/2025, web ,Puebla,"$27,517.65",Entregado
+558,135,2025-12-05,App,Querétaro,9198.00,Entregado
+550,36,2025-10-23,Web,Mérida,10126.90,Entregado
+334,22,2025-09-23,Web,Mérida,"$9,022.15",Entregado
+207,116,2025-01-04,App,León,"$25,643.55",Entregado
+505,29,10/12/2024,Web,Tijuana,"$9,472.15",Entregado
+198,142,2025-06-14,WEB,Monterrey,1499.00,Entregado
+447,80,03/03/2024,App,,6366.50,Entregado
+549,36,2024-11-19,Web,Mérida,"$10,330.20",Entregado
+172,30,2025-02-16, web ,Mérida,"$5,771.80",Entregado
+59,156,16/08/2025,Web,Querétaro,68968.95,Entregado
+186,167,2024-01-20,Tienda,Querétaro,7627.15,Entregado
+288,200,2024-12-04,Web,Monterrey,24377.05,Entregado
+203,56,2025-05-02, app ,Ciudad de México,1375.10,Entregado
+571,104,22/01/2024,Tienda,Guadalajara,12589.00,Cancelado
+452,80,2025-01-27,Web,,7197.00,Entregado
+498,29,2025-02-05,APP,Tijuana,"$10,046.05",Entregado
+4,110,25/09/2025, tienda ,Querétaro,"$27,120.25",Entregado
+96,71,2025-02-06,Tienda,,"$6,165.50",Devuelto
+195,142,2025-04-04,APP,Monterrey,,Entregado
+184,168,2025-01-26, app ,Mérida,,Entregado
+88,33,31/08/2025,Web,Ciudad de México,"$2,468.10",Entregado
+89,71,01/03/2025,App,,"$5,499.00",Entregado
+90,71,2025-03-01, tienda ,,16448.00,Entregado
+250,103,24/12/2024,App,León,1798.00,Entregado
+23,183,2025-05-31, web ,Puebla,57017.75,Devuelto
+497,124,2024-05-21,Tienda,Querétaro,674.10,Entregado
+409,91,2024-12-05,Tienda,León,14344.00,Entregado
+317,122,2024-06-10, web ,Guadalajara,"$3,563.90",Entregado
+424,109,2024-07-29, app ,Mérida,30317.10,Entregado
+227,87,06/07/2024, tienda ,León,1104.15,Cancelado
+400,32,2025-12-06, app ,Ciudad de México,"$9,348.30",Entregado
+249,103,2025-03-09,Web,León,22469.90,Entregado
+70,38,20/02/2025,APP,León,3855.30,Cancelado
+508,29,2025-05-04,Web,Tijuana,6117.10,Entregado
+259,25,2025-11-25, web ,Monterrey,31495.50,Entregado
+429,14,2025-12-16, web ,Ciudad de México,"$29,406.95",Entregado
+311,40,18/09/2025, web ,Ciudad de México,8007.20,Entregado
+467,199,15/12/2024,WEB,CDMX,14307.55,Entregado
+7,176,2025-09-15,Web,CDMX,31097.00,Entregado
+323,18,2024-03-18, app ,Tijuana,"$8,471.15",Entregado
+178,168,07/11/2024, tienda ,Mérida,3897.00,Entregado
+164,111,2024-06-28,Web,Querétaro,5499.00,Entregado
+46,83,16/03/2024,Web,Guadalajara,5837.10,Entregado
+229,87,2024-03-13,WEB,León,$160.20,Entregado
+256,107,2025-09-25,App,Ciudad de México,59.00,Entregado
+245,177,2024-01-10,Tienda,Mérida,4097.45,Entregado
+541,15,2025-05-30,App,Puebla,"$28,386.30",Entregado
+451,80,03/02/2024,Web,,4538.15,Entregado
+45,83,2025-05-05,APP,Guadalajara,46741.50,Entregado
+406,32,2024-10-14,WEB,Ciudad de México,"$13,797.00",Entregado
+226,87,2025-01-02, app ,León,"$11,138.25",Entregado
+56,156,2025-03-24,WEB,Querétaro,3197.00,Entregado
+21,183,2025-10-15,Web,Puebla,1947.00,Entregado
+395,85,2024-12-30,Tienda,Mérida,4461.20,Entregado
+461,138,2024-07-10,App,Querétaro,,Cancelado
+197,142,07/12/2024,Web,Monterrey,25907.95,Devuelto
+358,154,2025-10-18, web ,Puebla,4448.70,Entregado
+65,38,2025-11-23, app ,León,"$29,689.00",Entregado
+102,163,2025-11-18,Web,Querétaro,1299.00,Entregado
+274,81,2025-09-10,Web,Guadalajara,"$12,446.55",Entregado
+34,19,07/05/2024, app ,Ciudad de México,,Entregado
+174,30,26/03/2025,Web,Mérida,2579.15,Cancelado
+283,200,2025-05-29,Web,Monterrey,19336.25,Entregado
+363,34,24/04/2025,Tienda,León,3826.10,Entregado
+244,177,2025-04-12,Tienda,Mérida,116552.00,Entregado
+575,131,30/01/2024, web ,Guadalajara,46535.65,Entregado
+331,22,07/02/2025,APP,Mérida,899.00,Entregado
+13,28,15/08/2025,WEB,Monterrey,61494.00,Entregado
+64,38,2024-03-04, app ,León,"$7,927.10",Entregado
+441,74,2025-02-14, web ,Monterrey,"$4,354.20",Entregado
+479,55,2025-09-17,App,Puebla,20863.10,Entregado
+503,29,2025-06-05,WEB,Tijuana,"$60,585.00",Entregado
+536,48,2025-12-12,App,Mérida,121414.05,Entregado
+193,167,2025-01-17,APP,Querétaro,"$1,499.00",Entregado
+78,17,2024-09-26,App,Puebla,33853.10,Entregado
+103,163,13/04/2024,APP,Querétaro,"$53,878.85",Entregado
+30,114,2025-01-03,APP,Querétaro,27197.45,Entregado
+597,99,2025-10-27,Web,Tijuana,24397.00,Entregado
+70,38,20/02/2025,APP,León,3855.30,Cancelado
+531,72,2025-07-11, web ,Mérida,26112.50,Entregado
+464,27,03/10/2025,WEB,Guadalajara,749.00,Entregado
+149,76,2024-04-01,WEB,Querétaro,79185.00,Entregado
+125,84,2025-11-04,APP,Ciudad de México,39091.50,Entregado
+421,109,2024-07-18,Web,Mérida,19452.25,Entregado
+204,56,03/05/2024,Web,cdmx,$986.00,Entregado
+148,76,16/10/2025,Tienda,Querétaro,23749.05,Entregado
+527,197,2024-02-14, web ,Puebla,$719.10,Entregado
+545,181,02/10/2025, web ,Querétaro,"$2,322.15",Entregado
+273,81,26/12/2024,WEB,Guadalajara,1499.00,Entregado
+589,152,06/09/2025,Web,Monterrey,22338.50,Entregado
+510,137,2025-04-01,WEB,Querétaro,11598.00,Entregado
+420,109,2025-06-12,Web,Mérida,"$1,086.00",Entregado
+202,56,2025-11-20, tienda ,cdmx,1499.00,Entregado
+31,114,2025-05-05,App,Querétaro,1233.10,Entregado
+16,28,21/07/2025,Web,Monterrey,9489.00,Entregado
+101,163,17/03/2024,TIENDA,Querétaro,$799.00,Entregado
+408,164,2025-09-02,WEB,Tijuana,$674.10,Entregado
+312,40,2025-07-22,Web,Ciudad de México,2771.45,Devuelto
+5,110,2025-01-19,Tienda,Querétaro,13298.00,Entregado
+567,127,2025-07-14,App,Guadalajara,679.15,Entregado
+315,40,2024-10-20, app ,Ciudad de México,1286.30,Entregado
+3,110,2025-05-21, app ,Querétaro,,Entregado
+11,28,2025-03-26, app ,Monterrey,"$7,179.25",Devuelto
+422,109,25/09/2025, app ,Mérida,179.10,Entregado
+44,83,09/08/2025,Web,Guadalajara,106360.55,Entregado
+584,152,09/09/2024,App,Monterrey,254094.10,Entregado
+362,34,07/08/2025,App,León,"$11,735.15",Entregado
+110,150,2024-04-10,Web,Puebla,,Entregado
+579,123,30/05/2025,WEB,CDMX,19646.00,Entregado
+62,38,2025-09-26, app ,León,129364.05,Entregado
+187,167,2024-11-22,App,Querétaro,"$30,658.25",Entregado
+423,109,2024-08-11,Web,Mérida,1499.00,Cancelado
+193,167,2025-01-17,APP,Querétaro,"$1,499.00",Entregado
+518,179,2024-03-09,APP,CDMX,"$11,623.40",Entregado
+213,116,2025-01-15, web ,León,65230.50,Entregado
+524,45,21/11/2025,App,Monterrey,"$33,897.15",Entregado
+297,96,2025-03-15,WEB,Ciudad de México,249990.00,Entregado
+537,48,2024-05-05,WEB,Mérida,26763.50,Entregado
+161,111,2024-09-25,Web,Querétaro,8351.20,Cancelado
+431,14,2024-04-19,Web,cdmx,8211.25,Entregado
+522,45,2025-11-16, web ,Monterrey,41256.95,Entregado
+412,91,2025-09-11,Tienda,León,"$53,544.60",Devuelto
+302,96,01/05/2025,WEB,Ciudad de México,31720.20,Entregado
+114,141,2025-01-10, web ,Ciudad de México,4599.00,Entregado
+180,168,08/04/2025,App,Mérida,199.00,Entregado
+525,197,21/03/2024,Web,Puebla,11399.05,Entregado
+319,122,2024-04-19, app ,Guadalajara,62801.85,Entregado
+77,17,2025-11-06, web ,Puebla,"$17,890.80",Entregado
+376,143,2025-02-10, web ,Tijuana,"$5,473.15",Entregado
+326,18,2024-07-06,Tienda,Tijuana,2852.15,Cancelado
+372,143,2025-12-29, web ,Tijuana,3384.20,Entregado
+175,30,2025-09-01,App,Mérida,"$3,470.60",Entregado
+95,71,2025-01-13,Tienda,,"$1,896.00",Entregado
+543,15,15/12/2025,App,Puebla,7846.70,Entregado
+352,154,09/10/2025, app ,Puebla,,Entregado
+441,74,2025-02-14, web ,Monterrey,"$4,354.20",Entregado

@@ -1,0 +1,201 @@
+cliente_id,nombre,ciudad,estado,segmento,fecha_registro
+1,Jorge Martínez,,,Particular,2023-10-09
+2,María Torres,Guadalajara,Jalisco,Particular,2024-07-12
+3,Lucía Torres,Ciudad de México,CDMX,Particular,2023-08-27
+4,Andrés Martínez,Puebla,Puebla,Particular,2024-07-12
+5,Carlos Rivera,Querétaro,Querétaro,Particular,2023-01-07
+6,José Hernández,Querétaro,Querétaro,Particular,2023-12-11
+7,Fernanda García,Mérida,Yucatán,Empresa,2024-09-10
+8,María Ramírez,Guadalajara,Jalisco,Particular,2024-01-23
+9,Luis Flores,Mérida,Yucatán,Particular,2023-03-13
+10,José Rodríguez,Querétaro,Querétaro,Particular,2023-08-27
+11,Valeria Flores,Mérida,Yucatán,Particular,2023-12-30
+12,Alejandro Rivera,Guadalajara,Jalisco,Particular,2023-06-25
+13,Alejandro Martínez,León,Guanajuato,Particular,2024-10-17
+14,Camila Rodríguez,Ciudad de México,CDMX,Particular,2023-02-02
+15,Camila Martínez,Puebla,Puebla,Particular,2024-08-03
+16,Paola López,Tijuana,Baja California,Particular,2024-10-20
+17,Fernanda Rivera,Puebla,Puebla,Particular,2024-07-05
+18,Lucía Sánchez,Tijuana,Baja California,Particular,2023-05-22
+19,Carlos Flores,Ciudad de México,CDMX,Particular,2023-06-06
+20,Paola Ramírez,Guadalajara,Jalisco,Particular,2024-09-02
+21,Alejandro González,Ciudad de México,CDMX,Empresa,2023-04-28
+22,Carlos Sánchez,Mérida,Yucatán,Particular,2024-03-21
+23,Lucía Hernández,Querétaro,Querétaro,Empresa,2023-07-02
+24,Emilio Martínez,Querétaro,Querétaro,Particular,2024-06-03
+25,Ana Torres,Monterrey,Nuevo León,Particular,2024-06-27
+26,Diego Martínez,Ciudad de México,CDMX,Particular,2024-01-07
+27,María Ramírez,Guadalajara,Jalisco,Empresa,2024-05-12
+28,Carlos González,Monterrey,Nuevo León,Particular,2024-07-16
+29,Valeria Rivera,Tijuana,Baja California,Particular,2024-07-06
+30,Paola Hernández,Mérida,Yucatán,Particular,2024-06-13
+31,Alejandro Martínez,Guadalajara,Jalisco,Particular,2024-08-25
+32,Luis Martínez,Ciudad de México,CDMX,Particular,2024-10-08
+33,Lucía Martínez,Ciudad de México,CDMX,Particular,2023-03-14
+34,Regina Torres,León,Guanajuato,Particular,2023-05-16
+35,José Hernández,León,Guanajuato,Particular,2023-07-14
+36,Luis Flores,Mérida,Yucatán,Particular,2024-04-23
+37,José Martínez,Guadalajara,Jalisco,Particular,2023-12-14
+38,Fernanda Sánchez,León,Guanajuato,Particular,2023-07-07
+39,José García,Guadalajara,Jalisco,Particular,2024-07-17
+40,Carlos Rodríguez,Ciudad de México,CDMX,Particular,2023-08-31
+41,Carlos Rodríguez,Puebla,Puebla,Particular,2023-03-02
+42,Diego Rodríguez,Tijuana,Baja California,Particular,2024-04-10
+43,Valeria García,León,Guanajuato,Particular,2023-10-31
+44,Luis Torres,Ciudad de México,CDMX,Particular,2023-02-28
+45,María López,Monterrey,Nuevo León,Particular,2024-06-04
+46,Daniela Hernández,Guadalajara,Jalisco,Mayorista,2023-08-29
+47,Emilio Hernández,Puebla,Puebla,Particular,2023-02-10
+48,Camila Martínez,Mérida,Yucatán,Particular,2023-07-29
+49,Paola Pérez,Monterrey,Nuevo León,Mayorista,2023-11-04
+50,Regina Hernández,,,Particular,2024-09-28
+51,Miguel Hernández,Puebla,Puebla,Empresa,2023-05-16
+52,Alejandro Rivera,Mérida,Yucatán,Particular,2024-03-24
+53,Diego Flores,Ciudad de México,CDMX,Particular,2024-07-21
+54,Alejandro López,Monterrey,Nuevo León,Particular,2023-04-20
+55,Fernanda Ramírez,Puebla,Puebla,Particular,2023-07-28
+56,Fernanda García,Ciudad de México,CDMX,Particular,2024-03-09
+57,Carlos Rivera,Monterrey,Nuevo León,Particular,2023-09-26
+58,María Rivera,Tijuana,Baja California,Empresa,2023-04-25
+59,Alejandro López,Ciudad de México,CDMX,Particular,2024-08-19
+60,Miguel Martínez,Ciudad de México,CDMX,Particular,2023-02-10
+61,Andrés Torres,Guadalajara,Jalisco,Empresa,2024-07-27
+62,Andrés García,Puebla,Puebla,Particular,2023-07-01
+63,Jorge González,Mérida,Yucatán,Particular,2024-02-26
+64,Ricardo Martínez,Guadalajara,Jalisco,Particular,2023-02-09
+65,Jorge García,León,Guanajuato,Particular,2023-08-22
+66,Fernanda Pérez,Tijuana,Baja California,Particular,2023-03-13
+67,Camila García,Tijuana,Baja California,Particular,2024-07-03
+68,Luis Hernández,Querétaro,Querétaro,Particular,2023-09-29
+69,Andrés Torres,Mérida,Yucatán,Mayorista,2023-11-18
+70,Valeria González,Guadalajara,Jalisco,Particular,2024-08-13
+71,Valeria Pérez,,,Particular,2024-07-05
+72,José Rivera,Mérida,Yucatán,Empresa,2024-11-10
+73,Daniela Rivera,Querétaro,Querétaro,Particular,2023-12-01
+74,Daniela Flores,Monterrey,Nuevo León,Empresa,2024-11-11
+75,Daniela Ramírez,Monterrey,Nuevo León,Empresa,2023-11-05
+76,Regina Torres,Querétaro,Querétaro,Particular,2024-03-16
+77,Valeria Ramírez,León,Guanajuato,Particular,2024-11-22
+78,Lucía Flores,Monterrey,Nuevo León,Particular,2023-10-18
+79,Diego Martínez,Mérida,Yucatán,Empresa,2023-08-29
+80,Ricardo Torres,,,Empresa,2023-09-08
+81,Regina Martínez,Guadalajara,Jalisco,Empresa,2024-10-06
+82,Sofía Flores,Tijuana,Baja California,Particular,2023-09-07
+83,Carlos Rivera,Guadalajara,Jalisco,Particular,2023-08-13
+84,Paola López,Ciudad de México,CDMX,Empresa,2023-05-05
+85,Emilio Rivera,Mérida,Yucatán,Empresa,2024-03-29
+86,Paola López,Tijuana,Baja California,Empresa,2024-07-15
+87,Fernanda Ramírez,León,Guanajuato,Particular,2023-09-11
+88,Diego Martínez,Puebla,Puebla,Particular,2023-03-21
+89,Sofía López,Mérida,Yucatán,Particular,2023-03-24
+90,Andrés Rodríguez,Monterrey,Nuevo León,Particular,2023-03-07
+91,Andrés Rodríguez,León,Guanajuato,Empresa,2023-07-31
+92,Daniela Sánchez,Ciudad de México,CDMX,Particular,2024-08-12
+93,Andrés Ramírez,Mérida,Yucatán,Empresa,2024-02-04
+94,Andrés Sánchez,Puebla,Puebla,Particular,2023-10-07
+95,Carlos Sánchez,Mérida,Yucatán,Empresa,2024-02-19
+96,Regina Flores,Ciudad de México,CDMX,Particular,2024-08-29
+97,Carlos García,Tijuana,Baja California,Particular,2024-04-17
+98,Camila Rodríguez,Mérida,Yucatán,Particular,2023-12-01
+99,Ricardo García,Tijuana,Baja California,Empresa,2023-03-25
+100,Jorge Flores,Ciudad de México,CDMX,Particular,2023-12-25
+101,Valeria García,Ciudad de México,CDMX,Particular,2023-09-11
+102,José Torres,Puebla,Puebla,Mayorista,2024-11-16
+103,Carlos Torres,León,Guanajuato,Particular,2024-01-13
+104,Diego Hernández,Guadalajara,Jalisco,Particular,2023-06-17
+105,Daniela Rivera,Querétaro,Querétaro,Particular,2024-01-20
+106,Emilio Hernández,Puebla,Puebla,Empresa,2023-11-05
+107,Miguel Hernández,Ciudad de México,CDMX,Particular,2024-03-14
+108,Ricardo Hernández,,,Particular,2024-03-06
+109,Sofía Rodríguez,Mérida,Yucatán,Particular,2024-04-15
+110,Ricardo Sánchez,Querétaro,Querétaro,Particular,2024-07-05
+111,María González,Querétaro,Querétaro,Empresa,2023-09-09
+112,Emilio Flores,Puebla,Puebla,Particular,2024-08-06
+113,Carlos Sánchez,Ciudad de México,CDMX,Particular,2023-11-29
+114,Fernanda Ramírez,Querétaro,Querétaro,Particular,2024-09-02
+115,Ricardo Ramírez,Puebla,Puebla,Empresa,2024-02-21
+116,Paola García,León,Guanajuato,Particular,2024-05-17
+117,Diego Flores,Puebla,Puebla,Particular,2023-09-07
+118,Andrés Rivera,León,Guanajuato,Particular,2023-12-19
+119,Diego González,Mérida,Yucatán,Particular,2023-10-05
+120,Carlos Martínez,Puebla,Puebla,Particular,2024-07-02
+121,Lucía Torres,León,Guanajuato,Particular,2024-08-26
+122,Jorge Pérez,Guadalajara,Jalisco,Particular,2023-10-31
+123,Fernanda García,Ciudad de México,CDMX,Mayorista,2023-05-10
+124,Ricardo Hernández,Querétaro,Querétaro,Empresa,2023-05-10
+125,Camila López,Querétaro,Querétaro,Mayorista,2024-03-27
+126,José Hernández,Querétaro,Querétaro,Particular,2024-05-04
+127,Sofía López,Guadalajara,Jalisco,Empresa,2023-02-24
+128,José Ramírez,Querétaro,Querétaro,Empresa,2023-09-12
+129,Paola Sánchez,Puebla,Puebla,Particular,2024-01-25
+130,Luis Torres,Tijuana,Baja California,Mayorista,2024-09-27
+131,Valeria González,Guadalajara,Jalisco,Particular,2023-08-01
+132,María López,Monterrey,Nuevo León,Particular,2024-07-19
+133,Diego García,León,Guanajuato,Particular,2024-04-26
+134,María Flores,Querétaro,Querétaro,Particular,2024-04-09
+135,Regina Flores,Querétaro,Querétaro,Empresa,2024-10-02
+136,Jorge Flores,Puebla,Puebla,Particular,2024-07-11
+137,Luis López,Querétaro,Querétaro,Empresa,2023-03-15
+138,Diego Rivera,Querétaro,Querétaro,Particular,2024-04-24
+139,Paola Hernández,Querétaro,Querétaro,Particular,2024-05-20
+140,Fernanda García,Tijuana,Baja California,Particular,2024-09-10
+141,Fernanda Torres,Ciudad de México,CDMX,Particular,2024-11-19
+142,Paola González,Monterrey,Nuevo León,Particular,2024-10-29
+143,María Sánchez,Tijuana,Baja California,Particular,2024-05-18
+144,Carlos Pérez,Mérida,Yucatán,Particular,2023-04-18
+145,Alejandro García,León,Guanajuato,Particular,2024-02-15
+146,Daniela Ramírez,Mérida,Yucatán,Empresa,2023-04-29
+147,Paola Rodríguez,Ciudad de México,CDMX,Particular,2024-07-09
+148,Paola García,Mérida,Yucatán,Particular,2024-05-25
+149,Ricardo Hernández,Monterrey,Nuevo León,Particular,2024-03-24
+150,Alejandro García,Puebla,Puebla,Particular,2023-11-15
+151,Paola Hernández,Guadalajara,Jalisco,Particular,2023-04-27
+152,Lucía Rivera,Monterrey,Nuevo León,Particular,2023-10-26
+153,Paola Ramírez,León,Guanajuato,Particular,2023-09-07
+154,Sofía Hernández,Puebla,Puebla,Particular,2024-06-04
+155,Fernanda García,Tijuana,Baja California,Particular,2024-06-03
+156,Ricardo López,Querétaro,Querétaro,Particular,2024-08-16
+157,Alejandro Rodríguez,León,Guanajuato,Particular,2024-07-19
+158,Regina Rodríguez,Mérida,Yucatán,Particular,2023-09-02
+159,Daniela Rodríguez,,,Mayorista,2024-04-29
+160,Sofía Ramírez,Monterrey,Nuevo León,Mayorista,2023-02-07
+161,José Ramírez,Mérida,Yucatán,Empresa,2024-03-26
+162,Sofía Hernández,Ciudad de México,CDMX,Particular,2024-02-24
+163,María Pérez,Querétaro,Querétaro,Empresa,2024-02-12
+164,Ricardo Ramírez,Tijuana,Baja California,Particular,2024-10-03
+165,Diego Martínez,Guadalajara,Jalisco,Empresa,2024-12-01
+166,José Sánchez,Tijuana,Baja California,Particular,2024-10-10
+167,Camila García,Querétaro,Querétaro,Particular,2023-02-17
+168,Lucía Rodríguez,Mérida,Yucatán,Particular,2023-09-08
+169,Emilio Rodríguez,Monterrey,Nuevo León,Particular,2023-03-22
+170,Sofía Martínez,Puebla,Puebla,Particular,2024-08-20
+171,Ana Sánchez,Querétaro,Querétaro,Empresa,2024-11-13
+172,Regina González,Monterrey,Nuevo León,Particular,2023-12-20
+173,Diego Martínez,Tijuana,Baja California,Mayorista,2024-04-12
+174,Regina Pérez,León,Guanajuato,Particular,2024-01-26
+175,Daniela González,,,Particular,2024-11-05
+176,Diego Martínez,Ciudad de México,CDMX,Particular,2024-05-23
+177,Emilio González,Mérida,Yucatán,Particular,2023-07-14
+178,Luis González,Monterrey,Nuevo León,Empresa,2024-10-04
+179,María González,Ciudad de México,CDMX,Particular,2023-05-15
+180,Alejandro Pérez,Tijuana,Baja California,Particular,2023-05-16
+181,Ricardo González,Querétaro,Querétaro,Empresa,2023-09-21
+182,María López,Mérida,Yucatán,Empresa,2024-04-24
+183,Daniela Ramírez,Puebla,Puebla,Particular,2024-11-21
+184,José Sánchez,,,Particular,2024-07-03
+185,Miguel Hernández,Querétaro,Querétaro,Particular,2024-10-15
+186,Camila Torres,,,Particular,2024-07-28
+187,Diego Flores,Guadalajara,Jalisco,Particular,2024-04-20
+188,Diego Sánchez,,,Particular,2023-02-08
+189,Daniela Sánchez,Puebla,Puebla,Particular,2023-05-19
+190,Andrés Flores,Tijuana,Baja California,Particular,2023-06-08
+191,Luis Rivera,León,Guanajuato,Particular,2023-10-14
+192,Miguel Hernández,León,Guanajuato,Mayorista,2023-08-30
+193,Miguel García,Mérida,Yucatán,Particular,2024-10-22
+194,María Flores,Puebla,Puebla,Particular,2024-04-10
+195,Jorge López,Ciudad de México,CDMX,Empresa,2023-12-08
+196,Valeria Torres,Puebla,Puebla,Particular,2024-07-21
+197,Emilio García,Puebla,Puebla,Particular,2023-06-01
+198,Fernanda López,Monterrey,Nuevo León,Particular,2024-07-07
+199,Jorge Torres,Ciudad de México,CDMX,Particular,2024-01-02
+200,Andrés Ramírez,Monterrey,Nuevo León,Particular,2023-05-10
